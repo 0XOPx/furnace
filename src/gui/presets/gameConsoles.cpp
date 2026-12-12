@@ -299,5 +299,176 @@ void initSystemPresetsGameConsoles(std::vector<FurnaceGUISysCategory>& sysCatego
     },
     "tickRate=50.81300813008130081301"
   );
+  ENTRY(
+    _("CG-1000"), {
+      CH(DIV_SYSTEM_YM2610_FULL, 1.0f, 0, "")
+    }
+  );
+  ENTRY(
+    _("CatGame System 1"), {
+      CH(DIV_SYSTEM_SAA1099, 1.0f, 0, "")
+    }
+  );
+  ENTRY(
+    _("CatGame System 2"), {
+      CH(DIV_SYSTEM_SAA1099, 1.0f, 0, ""),
+      CH(DIV_SYSTEM_YM2151, 1.0f, 0, "")
+    }
+  );
+  ENTRY(
+    _("CatGame 8"), {
+      CH(DIV_SYSTEM_SAA1099, 1.0f, 0, "")
+    }
+  );
+    SUB_ENTRY(
+      _("CatGame 8 (FM)"), {
+        CH(DIV_SYSTEM_SAA1099, 1.0f, 0, ""),
+        CH(DIV_SYSTEM_YM2612, 1.0f, 0, "")
+      }
+    );
+    SUB_ENTRY(
+      _("CatGame 8 (PCM)"), {
+        CH(DIV_SYSTEM_SAA1099, 1.0f, 0, ""),
+        CH(DIV_SYSTEM_RF5C68, 1.0f, 0, "")
+      }
+    );
+    SUB_ENTRY(
+      _("CatGame 8 (FM + PCM)"), {
+        CH(DIV_SYSTEM_SAA1099, 1.0f, 0, ""),
+        CH(DIV_SYSTEM_YM2612, 1.0f, 0, ""),
+        CH(DIV_SYSTEM_RF5C68, 1.0f, 0, "")
+      }
+    );
+    SUB_ENTRY(
+      _("CatGame 8 (PSG)"), {
+        CH(DIV_SYSTEM_SAA1099, 1.0f, 0, ""),
+        CH(DIV_SYSTEM_SMS, 1.0f, 0, "")
+      }
+    );
+    SUB_ENTRY(
+      _("CatGame 8 (PCM + PSG)"), {
+        CH(DIV_SYSTEM_SAA1099, 1.0f, 0, ""),
+        CH(DIV_SYSTEM_RF5C68, 1.0f, 0, ""),
+        CH(DIV_SYSTEM_SMS, 1.0f, 0, "")
+      }
+    );
+    SUB_ENTRY(
+      _("CatGame 8 (FM + PCM + PSG)"), {
+        CH(DIV_SYSTEM_SAA1099, 1.0f, 0, ""),
+        CH(DIV_SYSTEM_YM2612, 1.0f, 0, ""),
+        CH(DIV_SYSTEM_RF5C68, 1.0f, 0, ""),
+        CH(DIV_SYSTEM_SMS, 1.0f, 0, "")
+      }
+    );
+  ENTRY(
+    _("CatGame Master System"), {
+      CH(DIV_SYSTEM_SAA1099, 1.0f, 0, "")
+    }
+  );
+    SUB_ENTRY(
+      _("CatGame Master System (FM expansion)"), {
+        CH(DIV_SYSTEM_SAA1099, 1.0f, 0, ""),
+        CH(DIV_SYSTEM_YM2612, 1.0f, 0, "")
+      }
+    );
+    SUB_ENTRY(
+      _("CatGame Master System (FM expansion + PSG)"), {
+        CH(DIV_SYSTEM_SAA1099, 1.0f, 0, ""),
+        CH(DIV_SYSTEM_YM2612, 1.0f, 0, ""),
+        CH(DIV_SYSTEM_SMS, 1.0f, 0, "")
+      }
+    );
+    SUB_ENTRY(
+      _("CatGame Master System (FM expansion + PCM)"), {
+        CH(DIV_SYSTEM_SAA1099, 1.0f, 0, ""),
+        CH(DIV_SYSTEM_YM2612, 1.0f, 0, ""),
+        CH(DIV_SYSTEM_RF5C68, 1.0f, 0, "")
+      }
+    );
+    SUB_ENTRY(
+      _("CatGame Master System (FM expansion + PCM + PSG)"), {
+        CH(DIV_SYSTEM_SAA1099, 1.0f, 0, ""),
+        CH(DIV_SYSTEM_YM2612, 1.0f, 0, ""),
+        CH(DIV_SYSTEM_RF5C68, 1.0f, 0, ""),
+        CH(DIV_SYSTEM_SMS, 1.0f, 0, "")
+      }
+    );
+  ENTRY(
+    _("CatGame Portable"), {
+      CH(DIV_SYSTEM_T6W28, 1.0f, 0, ""),
+      CH(DIV_SYSTEM_OPLL, 1.0f, 0, "")
+    }
+  );
+    SUB_ENTRY(
+      _("CatGame Portable (OPLL drums)"), {
+        CH(DIV_SYSTEM_T6W28, 1.0f, 0, ""),
+        CH(DIV_SYSTEM_OPLL_DRUMS, 1.0f, 0, "")
+      }
+    );
+  ENTRY(
+    _("CatGame 16"), {
+      CH(DIV_SYSTEM_N163, 1.0f, 0, ""),
+      CH(DIV_SYSTEM_SMS, 1.0f, 0, "")
+    }
+  );
+    SUB_ENTRY(
+      _("CatGame 16 (FM)"), {
+        CH(DIV_SYSTEM_N163, 1.0f, 0, ""),
+        CH(DIV_SYSTEM_SMS, 1.0f, 0, ""),
+        CH(DIV_SYSTEM_YM2612, 1.0f, 0, "")
+      }
+    );
+    SUB_ENTRY(
+      _("CatGame 16 (dual FM)"), {
+        CH(DIV_SYSTEM_N163, 1.0f, 0, ""),
+        CH(DIV_SYSTEM_SMS, 1.0f, 0, ""),
+        CH(DIV_SYSTEM_YM2612, 1.0f, 0, ""),
+        CH(DIV_SYSTEM_OPLL, 1.0f, 0, "")
+      }
+    );
+    SUB_ENTRY(
+      _("CatGame 16 (dual FM + drums)"), {
+        CH(DIV_SYSTEM_N163, 1.0f, 0, ""),
+        CH(DIV_SYSTEM_SMS, 1.0f, 0, ""),
+        CH(DIV_SYSTEM_YM2612, 1.0f, 0, ""),
+        CH(DIV_SYSTEM_OPLL_DRUMS, 1.0f, 0, "")
+      }
+    );
+  ENTRY(
+    _("CatGame 32"), {
+      CH(DIV_SYSTEM_OPL4, 1.0f, 0, "")
+    }
+  );
+    SUB_ENTRY(
+      _("CatGame 32 (OPL4 drums)"), {
+        CH(DIV_SYSTEM_OPL4_DRUMS, 1.0f, 0, "")
+      }
+    );
+    SUB_ENTRY(
+      _("CatGame 32 (CD extension)"), {
+        CH(DIV_SYSTEM_OPL4, 1.0f, 0, ""),
+        CH(DIV_SYSTEM_MSM5232, 1.0f, 0, "")
+      }
+    );
+  ENTRY(
+    _("CatGame 64"), {
+      CH(DIV_SYSTEM_MSM6295, 1.0f, 0, ""),
+      CH(DIV_SYSTEM_YM2203, 1.0f, 0, "")
+    }
+  );
+    SUB_ENTRY(
+      _("CatGame 64 (with OPL4)"), {
+        CH(DIV_SYSTEM_MSM6295, 1.0f, 0, ""),
+        CH(DIV_SYSTEM_YM2203, 1.0f, 0, ""),
+        CH(DIV_SYSTEM_OPL4, 1.0f, 0, "")
+      }
+    );
+    SUB_ENTRY(
+      _("CatGame 64 (with OPL4 drums)"), {
+        CH(DIV_SYSTEM_MSM6295, 1.0f, 0, ""),
+        CH(DIV_SYSTEM_YM2203, 1.0f, 0, ""),
+        CH(DIV_SYSTEM_OPL4_DRUMS, 1.0f, 0, "")
+      }
+    );
   CATEGORY_END;
 }
