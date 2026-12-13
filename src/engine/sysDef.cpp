@@ -937,6 +937,22 @@ void DivEngine::registerSystems() {
     }
   );
 
+  sysDefs[DIV_SYSTEM_SMORE_MASTER_SYSTEM_II]=new DivSysDef(
+    _("S'More Master System II"), NULL, 0xf6, 0, 7, 7, 7,
+    false, true, 0, false, 1U<<DIV_SAMPLE_DEPTH_8BIT, 0, 0,
+    _("a custom S'More sound chip with three square channels, two noise channels sharing one noise generator, and two independent 8-bit PCM channels."),
+    DivChanDefFunc({
+      DivChanDef(_("Square 1"), "S1", DIV_CH_PULSE, DIV_INS_STD),
+      DivChanDef(_("Square 2"), "S2", DIV_CH_PULSE, DIV_INS_STD),
+      DivChanDef(_("Square 3"), "S3", DIV_CH_PULSE, DIV_INS_STD),
+      DivChanDef(_("Noise 1"), "N1", DIV_CH_NOISE, DIV_INS_STD),
+      DivChanDef(_("Noise 2"), "N2", DIV_CH_NOISE, DIV_INS_STD),
+      DivChanDef(_("PCM 1"), "P1", DIV_CH_PCM, DIV_INS_AMIGA),
+      DivChanDef(_("PCM 2"), "P2", DIV_CH_PCM, DIV_INS_AMIGA)
+    }),
+    {}
+  );
+
   sysDefs[DIV_SYSTEM_SMS_OPLL]=new DivSysDef(
     _("Sega Master System + FM Expansion"), NULL, 0x43, 0x43, 13, 13, 13,
     true, true, 0, true, 0, 0, 0,
