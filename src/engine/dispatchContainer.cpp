@@ -26,6 +26,7 @@
 #include "platform/msm6295.h"
 #include "platform/namcowsg.h"
 #include "platform/sms.h"
+#include "platform/smoreMasterSystemII.h"
 #include "platform/opll.h"
 #include "platform/gb.h"
 #include "platform/pce.h"
@@ -284,6 +285,9 @@ void DivDispatchContainer::init(DivSystem sys, DivEngine* eng, int chanCount, do
         ((DivPlatformGenesisExt*)dispatch)->setYMFM(eng->getConfInt("ym2612Core",0));
       }
       ((DivPlatformGenesisExt*)dispatch)->setSoftPCM(true);
+      break;
+    case DIV_SYSTEM_SMORE_MASTER_SYSTEM_II:
+      dispatch=new DivPlatformSMoreMasterSystemII;
       break;
     case DIV_SYSTEM_SMS:
       dispatch=new DivPlatformSMS;

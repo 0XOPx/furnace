@@ -82,6 +82,28 @@ void initSystemPresetsGameConsoles(std::vector<FurnaceGUISysCategory>& sysCatego
       }
     );
   ENTRY(
+    _("S'More Master System II"), {
+      CH(DIV_SYSTEM_SMORE_MASTER_SYSTEM_II, 1.0f, 0, "")
+    }
+  );
+    SUB_ENTRY(
+      _("S'More Master System II (PAL)"), {
+        CH(DIV_SYSTEM_SMORE_MASTER_SYSTEM_II, 1.0f, 0, "clockSel=1")
+      }
+    );
+    SUB_ENTRY(
+      _("S'More Master System II (FM expansion)"), {
+        CH(DIV_SYSTEM_SMORE_MASTER_SYSTEM_II, 1.0f, 0, ""),
+        CH(DIV_SYSTEM_YM2612, 1.0f, 0, "")
+      }
+    );
+    SUB_ENTRY(
+      _("S'More Master System II (PAL, FM expansion)"), {
+        CH(DIV_SYSTEM_SMORE_MASTER_SYSTEM_II, 1.0f, 0, "clockSel=1"),
+        CH(DIV_SYSTEM_YM2612, 1.0f, 0, "")
+      }
+    );
+  ENTRY(
     _("Sega Master System"), {
       CH(DIV_SYSTEM_SMS, 1.0f, 0, "")
     }
