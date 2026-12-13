@@ -305,7 +305,7 @@ void DivPlatformSMoreMasterSystemII::notifyInsChange(int ins) {
 }
 
 void DivPlatformSMoreMasterSystemII::notifySampleChange(int sample) {
-  pcm.notifySampleChange(sample);
+  (void)sample;
 }
 
 void DivPlatformSMoreMasterSystemII::notifyPitchTable(int sample) {
