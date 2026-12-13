@@ -330,8 +330,8 @@ int DivPlatformSMoreMasterSystemII::init(DivEngine* p, int channels, int sugRate
   dumpWrites=false;
   skipRegisterWrites=false;
   for (int i=0;i<5;i++) oscBuf[i]=new DivDispatchOscBuffer;
-  setFlags(flags);
   pcm.init(parent,2,sugRate,flags);
+  setFlags(flags);
   reset();
   return 7;
 }
